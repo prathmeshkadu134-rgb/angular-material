@@ -1,0 +1,169 @@
+[ {
+  "id" : 1,
+  "firstName" : "Kaustub",
+  "lastName" : "Joshi",
+  "contact" : "9567463598",
+  "email" : "kaus@gmail.com",
+  "dob" : [ 2020, 12, 5 ],
+  "address" : "Mumbai"
+}, {
+  "id" : 4,
+  "firstName" : "Rajan",
+  "lastName" : "Sheety",
+  "contact" : "7632896853",
+  "email" : "rajan@gmail.com",
+  "dob" : [ 2012, 3, 26 ],
+  "address" : "Kerala"
+}, {
+  "id" : 5,
+  "firstName" : "Mandar",
+  "lastName" : "Sathe",
+  "contact" : "7699986312",
+  "email" : "mandar@gmail.com",
+  "dob" : [ 2007, 12, 12 ],
+  "address" : "Nagpur"
+}, {
+  "id" : 6,
+  "firstName" : "Kailash",
+  "lastName" : "Kundar",
+  "contact" : "7935866315",
+  "email" : "kailash@gmail.com",
+  "dob" : [ 2014, 11, 1 ],
+  "address" : "Punjab"
+}, {
+  "id" : 7,
+  "firstName" : "Rajesh",
+  "lastName" : "Mhatre",
+  "contact" : "8659777326",
+  "email" : "rajesh@gmail.com",
+  "dob" : [ 2009, 6, 7 ],
+  "address" : "Dombivali"
+}, {
+  "id" : 8,
+  "firstName" : "Ram",
+  "lastName" : "Kadam",
+  "contact" : "8673912669",
+  "email" : "ram@gmail.com",
+  "dob" : [ 2011, 3, 10 ],
+  "address" : "Pune"
+}, {
+  "id" : 9,
+  "firstName" : "Naman",
+  "lastName" : "Mishra",
+  "contact" : "9628649756",
+  "email" : "naman@gmail.com",
+  "dob" : [ 2013, 9, 6 ],
+  "address" : "Prayagraj"
+}, {
+  "id" : 10,
+  "firstName" : "Kranti",
+  "lastName" : "Labana",
+  "contact" : "9862354741",
+  "email" : "kranti@gmail.com",
+  "dob" : [ 2018, 5, 20 ],
+  "address" : "Delhi"
+}, {
+  "id" : 11,
+  "firstName" : "Manoj",
+  "lastName" : "Mehta",
+  "contact" : "8696357126",
+  "email" : "manoj@gmail.com",
+  "dob" : [ 2016, 7, 20 ],
+  "address" : "Rajkot"
+}, {
+  "id" : 12,
+  "firstName" : "Kushal",
+  "lastName" : "Sinha",
+  "contact" : "8659746326",
+  "email" : "kushal@gmail.com",
+  "dob" : [ 2010, 8, 14 ],
+  "address" : "Patna"
+}, {
+  "id" : 13,
+  "firstName" : "Kunal",
+  "lastName" : "Singh",
+  "contact" : "9768397611",
+  "email" : "kunal@gmail.com",
+  "dob" : [ 2013, 11, 19 ],
+  "address" : "Delhi"
+}, {
+  "id" : 14,
+  "firstName" : "Bhavesh",
+  "lastName" : "Bhoir",
+  "contact" : "7966621999",
+  "email" : "bhavesh@gmail.com",
+  "dob" : [ 2006, 3, 15 ],
+  "address" : "Mumbai"
+}, {
+  "id" : 15,
+  "firstName" : "Raj",
+  "lastName" : "Patil",
+  "contact" : "7692222793",
+  "email" : "raj@gmail.com",
+  "dob" : [ 2009, 12, 8 ],
+  "address" : "Badlapur"
+}, {
+  "id" : 16,
+  "firstName" : "Ronak",
+  "lastName" : "Malhotra",
+  "contact" : "7628938659",
+  "email" : "ronak@gmail.com",
+  "dob" : [ 2017, 3, 10 ],
+  "address" : "MP"
+}, {
+  "id" : 17,
+  "firstName" : "Monika",
+  "lastName" : "Shinde",
+  "contact" : "7693289416",
+  "email" : "monika@gmail.com",
+  "dob" : [ 2014, 5, 14 ],
+  "address" : "Kolhapur"
+}, {
+  "id" : 18,
+  "firstName" : "Yash",
+  "lastName" : "Dcosta",
+  "contact" : "7695384163",
+  "email" : "yash@gmail.com",
+  "dob" : [ 2004, 11, 18 ],
+  "address" : "Goa"
+}, {
+  "id" : 19,
+  "firstName" : "Vanita",
+  "lastName" : "Lulla",
+  "contact" : "7698532614",
+  "email" : "vanita@gmail.com",
+  "dob" : [ 2007, 9, 12 ],
+  "address" : "Nagpur"
+}, {
+  "id" : 20,
+  "firstName" : "Keerti",
+  "lastName" : "Kadam",
+  "contact" : "7693598654",
+  "email" : "keerti@gmail.com",
+  "dob" : [ 2009, 7, 16 ],
+  "address" : "Jalna"
+}, {
+  "id" : 21,
+  "firstName" : "Raghu",
+  "lastName" : "Sarkar",
+  "contact" : "7698632596",
+  "email" : "raghu@gmail.com",
+  "dob" : [ 2011, 8, 11 ],
+  "address" : "Punjab"
+}, {
+  "id" : 22,
+  "firstName" : "Balbeer",
+  "lastName" : "Thakur",
+  "contact" : "9632589745",
+  "email" : "balbeer@mail.com",
+  "dob" : [ 2009, 10, 23 ],
+  "address" : "Haryana"
+}, {
+  "id" : 23,
+  "firstName" : "Bilal",
+  "lastName" : "Khann",
+  "contact" : "7695321569",
+  "email" : "bilal@gmail.com",
+  "dob" : [ 2003, 3, 6 ],
+  "address" : "Bhandup"
+} ]

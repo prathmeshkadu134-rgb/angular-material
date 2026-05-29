@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container col-md-4 mt-5">
+  <mat-card class="p-4 shadow-sm">
+    <mat-card-header class="justify-content-center mb-3">
+      <mat-card-title class="text-success fw-bold" style="font-family: Roboto, sans-serif; font-size: 1.75rem;">
+        Login
+      </mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+        
+        <div class="mb-3">
+          <mat-form-field class="w-100" appearance="outline">
+            <mat-label>First Name</mat-label>
+            <input matInput type="text" formControlName="firstName" placeholder="Enter your first name">
+          </mat-form-field>
+        </div>
+
+        <div class="mb-3">
+          <mat-form-field class="w-100" appearance="outline">
+            <mat-label>Date Of Birth</mat-label>
+            <input matInput type="date" formControlName="dob">
+          </mat-form-field>
+        </div>
+
+        @if(errorMessage){
+          <div class="alert alert-danger small p-2 mb-3" role="alert">
+            {{errorMessage}}
+          </div>
+        }
+
+        <button mat-raised-button 
+                type="submit" 
+                class="w-100 py-4 fw-semibold text-white bg-success" 
+                [disabled]="loginForm.invalid">
+          Login
+        </button>
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>
+</body>
+</html>
